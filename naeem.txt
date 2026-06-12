@@ -1,0 +1,15 @@
+5 dis-advantages of database:
+
+1: agr internet nhi hogi to nhi chalay ga.
+2: agr kisi doosray banday ko password pata chal gya to wo open kr skta hai hamara account itmeans kai ye risky bhi ho skta hai.
+3: agr server crash ho gya to bhi nhi chaly ga hamari saari data delete ho jaye gi 
+4: agr kisi hacker nai webite hack krdi to hamari sari data wo dekh skta hai aur access kr skta hai .
+5: agr kisi aur ko hamara password pata hoga to wo bhi khol skta hai hamaray saath aik he time pai to ye dis advantage hai means aik he time pai do user same account access kr         rahe hai ye galat hai.
+
+
+5 advantages of file management:
+1: ismain internet ka koi masla nhi hai means agr internet na ho tab bhi chalay ga
+2: kisi doosray banday ko password pata nhi chalay ga Kyung kai ye hamara individual pc hai.
+3: ismain server ka koi jhanjhat nhi hai 
+4: agr pc public hai like school,uni ya kisi aur ka to wahan multi user hotay hai to hum us folder ko hide kr dain gai to doosra user nhi dekh sakta ye safe tareeqa hai.
+5: ismain hum table ,rows bhi bana sktay hai kyun kai ye SQL ka example hai
